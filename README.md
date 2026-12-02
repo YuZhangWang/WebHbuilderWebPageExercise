@@ -30,7 +30,7 @@
 | 原始目录 | `JS/05HbuilderWebPageExercise` |
 | 早期聚合仓库 | [`JS-Demo`](https://github.com/YuZhangWang/JS-Demo) |
 | 独立仓库 | [`WebHbuilderWebPageExercise`](https://github.com/YuZhangWang/WebHbuilderWebPageExercise) |
-| 配套博客 | [Hbuilder Web Page Exercise](https://yuzhang.wang/project-web-hbuilder-web-page-exercise/) |
+| 配套博客 | [Hbuilder Web Page Exercise](https://yuzhang.wang/318-web-hbuilder-web-page-exercise/) |
 
 ## 目录结构
 
@@ -135,7 +135,7 @@ py -3 -m http.server 8000
 
 ## 相关文章
 
-- 博客文章：[Hbuilder Web Page Exercise](https://yuzhang.wang/project-web-hbuilder-web-page-exercise/)
+- 博客文章：[Hbuilder Web Page Exercise](https://yuzhang.wang/318-web-hbuilder-web-page-exercise/)
 - GitHub 仓库：[WebHbuilderWebPageExercise](https://github.com/YuZhangWang/WebHbuilderWebPageExercise)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
